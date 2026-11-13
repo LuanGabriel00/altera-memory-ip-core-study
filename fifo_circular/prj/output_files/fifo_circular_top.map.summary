@@ -1,0 +1,20 @@
+Analysis & Synthesis Status : Successful - Wed Nov 11 22:34:47 2026
+Quartus II 64-Bit Version : 13.1.0 Build 162 10/23/2013 SJ Web Edition
+Revision Name : fifo_circular_top
+Top-level Entity Name : fifo_circular_top
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 44
+    Memory ALUTs : 0
+    Dedicated logic registers : 74
+Total registers : 74
+Total pins : 23
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
